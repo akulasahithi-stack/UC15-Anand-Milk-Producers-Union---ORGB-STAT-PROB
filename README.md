@@ -13,7 +13,7 @@ Dairy cooperative, Anand · 280 employees · attrition 18% “Young graduates le
  *CLEAN DATA*
  blob:https://y26bba.klef.in/1b3df818-0e2a-44cc-83b9-986a2f29c958
 
-EXECUTION PLAN
+''EXECUTION PLAN''
 
 1. Phase 1 – Problem definition and data planning
 
